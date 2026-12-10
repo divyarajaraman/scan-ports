@@ -66,4 +66,4 @@ These ports did not respond as open or closed, which usually means a firewall is
 ## Files in This Repository
 - `README.md` : this report
 - `task-1 scan_results.txt` : raw Nmap scan output
-- `screenshots/` : screenshots of the scan (add here)
+- `nmap_scan_screenshot` : screenshot of the scan 
